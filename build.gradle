@@ -45,5 +45,8 @@ test {
     systemProperty "webdriver.chrome.driver", "C:\\Users\\Acer\\Documents\\SQA\\chrome-win64\\chromedriver.exe"
     systemProperty "webdriver.driver", "chrome"
     systemProperty "serenity.browser", "chrome"
+    // Ensure Chrome starts maximized to avoid race conditions when maximizing later
+    systemProperty "webdriver.chrome.switches", "--start-maximized,--disable-gpu"
+    systemProperty "webdriver.chrome.args", "--start-maximized,--disable-gpu"
     ignoreFailures = true
 }
